@@ -225,9 +225,9 @@ export default function MbaLandingPage() {
             </h1>
 
             <p className="text-sm sm:text-lg text-slate-200 max-w-2xl leading-relaxed">
-              Get 1-on-1 expert counselling to compare India&apos;s top
-              UGC-approved Online MBA universities, fee structures, 0% EMI
-              plans, and placement records — all in one place.
+              Designed for working professionals and graduates. Get complete
+              Online MBA 2027 syllabus, fee structure, 0% EMI plans, and career
+              support directly from VBIMT.
             </p>
 
             {/* Trust Stats */}
