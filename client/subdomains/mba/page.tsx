@@ -116,15 +116,16 @@ export default function MbaLandingPage() {
     specialisation: "Marketing Management",
   });
   const [consent, setConsent] = useState(true);
+  const [isModalOpen, setIsModalOpen] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
-  const scrollToForm = (spec?: string) => {
+  const openModal = (spec?: string) => {
     if (spec) {
       setFormData((prev) => ({ ...prev, specialisation: spec }));
     }
-    formRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+    setIsModalOpen(true);
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -201,7 +202,7 @@ export default function MbaLandingPage() {
             </span>
           </div>
           <button
-            onClick={() => scrollToForm()}
+            onClick={() => openModal()}
             className="px-4 py-2 rounded-lg bg-[#ffc21c] hover:bg-[#ffb300] text-[#0b1f44] font-black text-xs sm:text-sm transition-colors cursor-pointer"
           >
             Apply Now →
@@ -453,7 +454,7 @@ export default function MbaLandingPage() {
             {SPECIALISATIONS.map((spec) => (
               <div
                 key={spec.name}
-                onClick={() => scrollToForm(spec.name)}
+                onClick={() => openModal(spec.name)}
                 className="p-5 rounded-2xl border border-slate-200 hover:border-[#0b1f44] hover:shadow-md transition-all cursor-pointer bg-[#f8fafc]"
               >
                 <div className="flex items-center justify-between mb-2">
@@ -507,12 +508,150 @@ export default function MbaLandingPage() {
       {/* Sticky Mobile Bottom CTA */}
       <div className="fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-slate-200 p-3 md:hidden shadow-[0_-4px_20px_rgba(0,0,0,0.08)]">
         <button
-          onClick={() => scrollToForm()}
+          onClick={() => openModal()}
           className="w-full py-3 rounded-xl bg-[#ff9900] text-white font-black text-sm shadow-md"
         >
           Apply Now · Get Free MBA Fee Structure →
         </button>
       </div>
+
+      {/* Popup Lead Form Modal */}
+      {isModalOpen && (
+        <div
+          className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4"
+          onClick={() => setIsModalOpen(false)}
+        >
+          <div
+            className="bg-white text-[#13223b] rounded-2xl shadow-2xl w-full max-w-md p-6 relative border-t-4 border-[#ffc21c]"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              onClick={() => setIsModalOpen(false)}
+              aria-label="Close"
+              className="absolute top-3 right-3 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-black flex items-center justify-center cursor-pointer"
+            >
+              ×
+            </button>
+            <div className="text-center mb-4">
+              <span className="inline-block px-3 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[11px] font-black uppercase tracking-wider mb-1">
+                Free Counselling &amp; Fee Brochure
+              </span>
+              <h3 className="text-xl font-black text-[#0b1f44]">
+                Apply for Online MBA 2027
+              </h3>
+            </div>
+            {error && (
+              <div className="mb-3 p-2.5 rounded-lg bg-red-50 border border-red-200 text-red-700 text-xs font-semibold">
+                {error}
+              </div>
+            )}
+            <form onSubmit={handleSubmit} className="space-y-3">
+              <input
+                type="text"
+                required
+                placeholder="Full Name *"
+                value={formData.name}
+                onChange={(e) =>
+                  setFormData({ ...formData, name: e.target.value })
+                }
+                className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#0b1f44]"
+              />
+              <input
+                type="tel"
+                inputMode="numeric"
+                maxLength={10}
+                required
+                placeholder="10-Digit Mobile Number *"
+                value={formData.phone}
+                onChange={(e) =>
+                  setFormData({
+                    ...formData,
+                    phone: e.target.value.replace(/\D/g, "").slice(0, 10),
+                  })
+                }
+                className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#0b1f44]"
+              />
+              <input
+                type="email"
+                required
+                placeholder="Email Address *"
+                value={formData.email}
+                onChange={(e) =>
+                  setFormData({ ...formData, email: e.target.value })
+                }
+                className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#0b1f44]"
+              />
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <select
+                  value={formData.state}
+                  onChange={(e) =>
+                    setFormData({ ...formData, state: e.target.value })
+                  }
+                  className="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#0b1f44]"
+                >
+                  <option value="">Select State</option>
+                  {INDIAN_STATES.map((st) => (
+                    <option key={st} value={st}>
+                      {st}
+                    </option>
+                  ))}
+                </select>
+                <select
+                  value={formData.specialisation}
+                  onChange={(e) =>
+                    setFormData({ ...formData, specialisation: e.target.value })
+                  }
+                  className="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#0b1f44]"
+                >
+                  {SPECIALISATIONS.map((sp) => (
+                    <option key={sp.name} value={sp.name}>
+                      {sp.name}
+                    </option>
+                  ))}
+                </select>
+              </div>
+              <label className="flex items-start gap-2 text-[11px] text-slate-600 cursor-pointer leading-snug">
+                <input
+                  type="checkbox"
+                  checked={consent}
+                  onChange={(e) => setConsent(e.target.checked)}
+                  className="mt-0.5 accent-[#0b1f44]"
+                />
+                <span>
+                  I authorize VBIMT to contact me regarding Online MBA
+                  admissions, and agree to the{" "}
+                  <Link
+                    href="/privacy-policy"
+                    onClick={(e) => e.stopPropagation()}
+                    className="text-[#0b1f44] underline font-semibold"
+                  >
+                    Privacy Policy
+                  </Link>{" "}
+                  &amp;{" "}
+                  <Link
+                    href="/terms-and-conditions"
+                    onClick={(e) => e.stopPropagation()}
+                    className="text-[#0b1f44] underline font-semibold"
+                  >
+                    Terms
+                  </Link>
+                  .
+                </span>
+              </label>
+              <button
+                type="submit"
+                disabled={submitting}
+                className="w-full py-3.5 rounded-xl bg-[#ff9900] hover:bg-[#e68a00] text-white font-black text-sm shadow-lg transition-all cursor-pointer disabled:opacity-60"
+              >
+                {submitting
+                  ? "Submitting..."
+                  : "Get Free MBA Fee & Brochure →"}
+              </button>
+            </form>
+          </div>
+        </div>
+      )}
 
       <CompliantFooter />
     </div>
