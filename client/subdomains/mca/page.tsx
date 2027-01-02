@@ -439,7 +439,7 @@ export default function McaLandingPage() {
         </button>
       </div>
 
-      <CompliantFooter variant="dark" />
+      <CompliantFooter />
     </div>
   );
 }

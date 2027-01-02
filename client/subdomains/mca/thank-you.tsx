@@ -52,7 +52,7 @@ export default function McaThankYou() {
         </div>
       </main>
 
-      <CompliantFooter variant="dark" />
+      <CompliantFooter />
     </div>
   );
 }
