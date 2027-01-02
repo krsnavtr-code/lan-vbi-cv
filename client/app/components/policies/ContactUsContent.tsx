@@ -100,8 +100,8 @@ export default function ContactUsContent() {
               </p>
               <p className="text-slate-700">
                 Student Support &amp; Verification:{" "}
-                <a href="mailto:support@vbimt.org.in" className="font-semibold text-blue-700 hover:underline">
-                  support@vbimt.org.in
+                <a href="mailto:info@vbimt.org.in" className="font-semibold text-blue-700 hover:underline">
+                  info@vbimt.org.in
                 </a>
               </p>
             </div>

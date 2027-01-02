@@ -74,7 +74,7 @@ export default function PrivacyPolicyContent() {
           By submitting your details on our enquiry forms, you expressly consent to receive academic advisory communications from vbimt and its verified counselors via phone call, SMS, WhatsApp, and email, overriding any National Do Not Disturb (NDNC / DND) registration for this specific academic inquiry.
         </p>
         <p className="text-sm">
-          You may revoke your consent or opt out of non-essential communications at any time by sending an email to <a href="mailto:support@vbimt.org.in" className="text-blue-700 underline font-semibold">support@vbimt.org.in</a> or replying &quot;STOP&quot; to our WhatsApp messages.
+          You may revoke your consent or opt out of non-essential communications at any time by sending an email to <a href="mailto:info@vbimt.org.in" className="text-blue-700 underline font-semibold">info@vbimt.org.in</a> or replying &quot;STOP&quot; to our WhatsApp messages.
         </p>
       </div>
 

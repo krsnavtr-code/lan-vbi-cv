@@ -55,7 +55,7 @@ export default function AboutUsContent() {
             <div className="text-slate-800">
               <a href="mailto:info@vbimt.org.in" className="text-blue-700 hover:underline">info@vbimt.org.in</a>
               {" • "}
-              <a href="mailto:support@vbimt.org.in" className="text-blue-700 hover:underline">support@vbimt.org.in</a>
+              <a href="mailto:info@vbimt.org.in" className="text-blue-700 hover:underline">info@vbimt.org.in</a>
             </div>
           </div>
           <div className="space-y-1">

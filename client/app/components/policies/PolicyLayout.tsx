@@ -154,7 +154,7 @@ export default function PolicyLayout({
               <strong>Corporate Address:</strong> Plot No. 63, Sector 64 Rd, B Block, Sector 63, Noida, Uttar Pradesh 201301, India (Near Lohia Kia Sales).
             </p>
             <p>
-              <strong>Email:</strong> info@vbimt.org.in | <strong>Support:</strong> support@vbimt.org.in
+              <strong>Email:</strong> info@vbimt.org.in
             </p>
             <p className="text-slate-400 pt-2">
               © {new Date().getFullYear()} VBIMT. All rights reserved.
