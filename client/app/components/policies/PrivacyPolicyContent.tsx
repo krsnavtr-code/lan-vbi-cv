@@ -115,7 +115,6 @@ export default function PrivacyPolicyContent() {
           <div><strong>Organisation:</strong> vbimt Educational Advisory</div>
           <div><strong>Office Address:</strong> Plot No. 63, Sector 64 Rd, B Block, Sector 63, Noida, Uttar Pradesh 201301, India</div>
           <div><strong>Direct Grievance Email:</strong> <a href="mailto:grievance@vbimt.org.in" className="text-blue-700 underline font-medium">grievance@vbimt.org.in</a> (copy to <a href="mailto:info@vbimt.org.in" className="text-blue-700 underline font-medium">info@vbimt.org.in</a>)</div>
-          <div><strong>Helpline Number:</strong> +91 9266585858</div>
           <div><strong>Response Timeline:</strong> Within 48 business hours</div>
         </div>
       </div>

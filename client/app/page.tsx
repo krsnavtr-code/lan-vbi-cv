@@ -90,9 +90,9 @@ export default function RootHomePage() {
             </span>
           </div>
           <div className="flex items-center gap-3 text-xs mx-auto sm:mx-0">
-            <span>Student Helpline:</span>
-            <a href="tel:+919266585858" className="text-[#f5c84b] hover:underline font-bold">
-              +91 9266585858
+            <span>Email:</span>
+            <a href="mailto:info@vbimt.org.in" className="text-[#f5c84b] hover:underline font-bold">
+              info@vbimt.org.in
             </a>
           </div>
         </div>
@@ -134,12 +134,6 @@ export default function RootHomePage() {
           </nav>
 
           <div className="flex items-center gap-3">
-            <a
-              href="tel:+919266585858"
-              className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-800 hover:bg-slate-200 transition-colors"
-            >
-              <span>📞</span> +91 9266585858
-            </a>
             <a
               href="#contact"
               className="px-4 py-2 rounded-xl text-xs font-extrabold bg-[#ef3e35] text-white hover:bg-[#d6342c] transition-colors shadow-xs"
@@ -275,7 +269,7 @@ export default function RootHomePage() {
                   <strong>Corporate Headquarters:</strong> Plot No. 63, Sector 64 Rd, B Block, Sector 63, Noida, Uttar Pradesh 201301, India (Near Lohia Kia Sales)
                 </div>
                 <div>
-                  <strong>Primary Helpline:</strong> +91 9266585858 | <strong>Email:</strong> info@vbimt.org.in
+                  <strong>Email:</strong> info@vbimt.org.in
                 </div>
                 <div>
                   <strong>Support Hours:</strong> Monday to Saturday: 9:30 AM to 6:30 PM IST
@@ -356,20 +350,12 @@ export default function RootHomePage() {
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
-            <a
-              href="tel:+919266585858"
+            <Link
+              href="/contact-us"
               className="px-6 py-3.5 rounded-xl font-black text-sm bg-gradient-to-r from-[#f3c64b] to-[#ffe79b] text-[#16263d] shadow-sm hover:-translate-y-0.5 transition-transform"
             >
-              Call Helpline: +91 9266585858
-            </a>
-            <a
-              href="https://wa.me/919266585858?text=Hi%2C%20I%20want%20guidance%20for%20online%20degree%20programmes."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-6 py-3.5 rounded-xl font-bold text-sm bg-[#25d366] text-white shadow-sm hover:-translate-y-0.5 transition-transform"
-            >
-              Chat on WhatsApp
-            </a>
+              Get Free Counseling →
+            </Link>
             <Link
               href="/contact-us"
               className="px-6 py-3.5 rounded-xl font-bold text-sm bg-slate-900 text-white hover:bg-slate-800 transition-colors"

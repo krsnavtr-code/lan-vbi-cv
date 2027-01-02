@@ -116,12 +116,6 @@ export default function CuOnlineTemplate({ config }: { config: CuProgramConfig }
         </a>
 
         <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-          <a
-            href="tel:+919266585858"
-            className="bg-[#f4b323] hover:bg-[#e0a218] text-[#102d59] font-extrabold text-xs sm:text-sm px-3 sm:px-4 py-2.5 rounded-md whitespace-nowrap transition-colors"
-          >
-            ☎ Call +91 92665 85858
-          </a>
           <button
             type="button"
             onClick={() => setPopupOpen(true)}
@@ -474,26 +468,6 @@ export default function CuOnlineTemplate({ config }: { config: CuProgramConfig }
         partnershipType="general"
         theme="dark"
       />
-
-      {/* Mobile Sticky CTA */}
-      <div className="fixed bottom-0 left-0 right-0 bg-white p-2.5 flex gap-2.5 z-40 shadow-[0_-4px_18px_rgba(0,0,0,0.12)] sm:hidden">
-        <a
-          href={`https://wa.me/919266585858?text=${encodeURIComponent(
-            `Hi, I want details about ${config.program}`
-          )}`}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex-1 text-center py-3 rounded-lg font-extrabold text-sm bg-[#16a765] text-white"
-        >
-          WhatsApp
-        </a>
-        <a
-          href="tel:+919266585858"
-          className="flex-1 text-center py-3 rounded-lg font-extrabold text-sm bg-[#f4b323] text-[#102d59]"
-        >
-          Call Now
-        </a>
-      </div>
 
       {/* Popup Modal */}
       {popupOpen && (

@@ -72,25 +72,14 @@ export default function ContactUsContent() {
           {/* Card 2: Phone & WhatsApp */}
           <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 flex items-start gap-4">
             <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-lg shrink-0">
-              📞
+              ✉️
             </div>
             <div className="space-y-1 text-xs">
-              <h3 className="font-bold text-slate-900 text-sm">Direct Phone &amp; WhatsApp</h3>
+              <h3 className="font-bold text-slate-900 text-sm">Email Support</h3>
               <p className="text-slate-700">
-                Helpline:{" "}
-                <a href="tel:+919266585858" className="font-bold text-blue-700 hover:underline">
-                  +91 9266585858
-                </a>
-              </p>
-              <p className="text-slate-700">
-                WhatsApp:{" "}
-                <a
-                  href="https://wa.me/919266585858?text=Hi%2C%20I%20have%20an%20admission%20inquiry%20regarding%20online%20programmes."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-bold text-emerald-700 hover:underline"
-                >
-                  +91 9266585858 (Chat with Counselor)
+                Email:{" "}
+                <a href="mailto:info@vbimt.org.in" className="font-bold text-blue-700 hover:underline">
+                  info@vbimt.org.in
                 </a>
               </p>
             </div>

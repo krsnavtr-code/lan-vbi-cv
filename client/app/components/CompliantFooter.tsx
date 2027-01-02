@@ -58,13 +58,6 @@ export default function CompliantFooter({
               </div>
               <div className={`flex flex-wrap items-center gap-x-4 gap-y-1 ${isDark ? "text-slate-300" : "text-slate-700"}`}>
                 <span>
-                  Helpline:{" "}
-                  <a href="tel:+919266585858" className={`${isDark ? "text-emerald-400" : "text-emerald-700 font-bold"} hover:underline`}>
-                    +91 9266585858
-                  </a>
-                </span>
-                <span>•</span>
-                <span>
                   Email:{" "}
                   <a href="mailto:info@vbimt.org.in" className={`${isDark ? "text-blue-400" : "text-blue-700 font-medium"} hover:underline`}>
                     info@vbimt.org.in

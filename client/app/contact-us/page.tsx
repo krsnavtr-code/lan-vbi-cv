@@ -5,7 +5,7 @@ import ContactUsContent from "@/app/components/policies/ContactUsContent";
 export const metadata: Metadata = {
   title: "Contact Us & Corporate Office | vbimt",
   description:
-    "Contact vbimt admissions helpline at +91 9266585858 or visit our corporate office at Sector 63, Noida, Uttar Pradesh.",
+    "Contact vbimt admissions team or visit our corporate office at Sector 63, Noida, Uttar Pradesh.",
 };
 
 export default function ContactUsPage() {

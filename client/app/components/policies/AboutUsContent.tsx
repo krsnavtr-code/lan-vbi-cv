@@ -50,14 +50,6 @@ export default function AboutUsContent() {
           </div>
           <div className="space-y-1">
             <span className="font-semibold text-slate-500 uppercase tracking-wider text-[10px] block">
-              Student Helpline / Phone:
-            </span>
-            <a href="tel:+919266585858" className="text-blue-700 font-bold hover:underline">
-              +91 9266585858
-            </a>
-          </div>
-          <div className="space-y-1">
-            <span className="font-semibold text-slate-500 uppercase tracking-wider text-[10px] block">
               Official Email Addresses:
             </span>
             <div className="text-slate-800">
