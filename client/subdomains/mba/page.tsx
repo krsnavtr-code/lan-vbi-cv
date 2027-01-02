@@ -62,7 +62,7 @@ const FAQS = [
     a: "Yes. An Online MBA from a UGC-DEB entitled university holds the exact same academic value as a regular on-campus MBA degree.",
   },
   {
-    q: "What is the eligibility criteria for Online MBA 2027?",
+    q: "What are the eligibility criteria for Online MBA 2027?",
     a: "Graduation in any discipline from a recognised university (minimum 50% aggregate; 45% for reserved categories). Final-year students can also apply.",
   },
   {
