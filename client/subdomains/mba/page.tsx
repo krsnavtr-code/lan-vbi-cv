@@ -62,7 +62,7 @@ const FAQS = [
     a: "Yes. An Online MBA from a UGC-DEB entitled university holds the exact same academic value as a regular on-campus MBA degree.",
   },
   {
-    q: "What is the eligibility criteria for Online MBA 2026?",
+    q: "What is the eligibility criteria for Online MBA 2027?",
     a: "Graduation in any discipline from a recognised university (minimum 50% aggregate; 45% for reserved categories). Final-year students can also apply.",
   },
   {
@@ -180,7 +180,7 @@ export default function MbaLandingPage() {
     <div className="min-h-screen bg-[#f6f8fc] text-[#13223b] font-sans pb-20 md:pb-0">
       {/* Urgency Top Bar */}
       <div className="bg-[#ffc21c] text-[#0b1f44] text-center py-2 px-4 text-xs sm:text-sm font-extrabold tracking-wide">
-        🎓 ADMISSIONS OPEN 2026 BATCH · UGC-DEB APPROVED ONLINE MBA · LIMITED
+        🎓 ADMISSIONS OPEN 2027 BATCH · UGC-DEB APPROVED ONLINE MBA · LIMITED
         SCHOLARSHIP SEATS
       </div>
 
@@ -192,7 +192,7 @@ export default function MbaLandingPage() {
               Online<span className="text-[#ffc21c]">MBA</span>
             </span>
             <span className="hidden sm:inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-white/10 text-[#ffd24a] border border-white/15">
-              2026 Admissions
+              2027 Admissions
             </span>
           </div>
           <button
@@ -269,7 +269,7 @@ export default function MbaLandingPage() {
                   Free Counselling &amp; Fee Brochure
                 </span>
                 <h2 className="text-xl sm:text-2xl font-black text-[#0b1f44]">
-                  Enquire Now for 2026 Batch
+                  Enquire Now for 2027 Batch
                 </h2>
                 <p className="text-xs text-slate-500 mt-1">
                   Get instant callback with scholarship &amp; EMI details

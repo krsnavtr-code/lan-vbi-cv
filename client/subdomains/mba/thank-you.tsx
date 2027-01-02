@@ -18,7 +18,7 @@ export default function MbaThankYou({
               Online<span className="text-[#ffc21c]">MBA</span>
             </span>
             <span className="hidden sm:inline-block text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-white/10 text-[#ffd24a]">
-              Admissions 2026
+              Admissions 2027
             </span>
           </Link>
           <Link
@@ -40,7 +40,7 @@ export default function MbaThankYou({
           </div>
 
           <span className="inline-block px-3.5 py-1 bg-amber-50 text-amber-800 text-xs font-black rounded-full border border-amber-200 uppercase tracking-wider mb-3">
-            Application Received · 2026 Batch
+            Application Received · 2027 Batch
           </span>
 
           <h1 className="text-2xl sm:text-4xl font-black text-[#0f2347] tracking-tight mb-3">
@@ -89,7 +89,7 @@ export default function MbaThankYou({
                 Fast-Track Admission
               </div>
               <p className="text-xs text-[#64748b] mt-1">
-                Complete online documentation & lock your 2026 batch seat.
+                Complete online documentation & lock your 2027 batch seat.
               </p>
             </div>
           </div>
