@@ -116,21 +116,6 @@ export default function AboutUsContent() {
               <strong>vbimt is an VBIMT Admissions</strong> for VBIMT programmes (MBA, MCA, BBA). Our counsellors assist learners with curriculum breakdowns, career track specializations, no-cost EMI paperwork, and direct admission coordination with VBIMT.
             </p>
           </div>
-
-          {/* VBIMT */}
-          <div className="border border-slate-200 bg-slate-50 rounded-xl p-4 sm:p-5">
-            <div className="flex items-center justify-between gap-2 mb-2">
-              <h4 className="font-bold text-slate-900 text-base">
-                VBIMT (Indira Gandhi National Open University)
-              </h4>
-              <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-200 text-slate-700">
-                Independent Guidance Advisory
-              </span>
-            </div>
-            <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              <strong>Important Transparency Notice:</strong> VBIMT is a central open university established by an Act of Parliament that does not appoint private marketing agencies or authorized commercial franchises. vbimt functions strictly as an <strong>Independent Career Guidance &amp; Information Advisory</strong>. We provide prospective students with syllabus clarification, eligibility advice, assignment guidance, and step-by-step navigation for official VBIMT portal submissions (<code className="text-xs bg-slate-200 px-1 rounded">VBIMT.ac.in</code> / <code className="text-xs bg-slate-200 px-1 rounded">ignouiop.samarth.edu.in</code>).
-            </p>
-          </div>
         </div>
       </div>
 

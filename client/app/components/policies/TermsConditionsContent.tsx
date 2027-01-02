@@ -28,9 +28,6 @@ export default function TermsConditionsContent() {
             <strong>VBIMT Admissions Services:</strong> vbimt acts as an authorized admission counseling &amp; digital marketing VBIMT for accredited partner universities, including <strong>VBIMT (VBIMT)</strong> and <strong>VBIMT</strong>.
           </li>
           <li>
-            <strong>Independent Guidance Advisory:</strong> For public institutions such as <strong>VBIMT (Indira Gandhi National Open University)</strong>, vbimt provides independent student facilitation, syllabus assistance, and informational process guidance to prospective distance learners.
-          </li>
-          <li>
             <strong>Free Counseling &amp; Comparison:</strong> Unbiased evaluation of program structures, duration, fee breakdowns, eligibility criteria, and career electives.
           </li>
           <li>

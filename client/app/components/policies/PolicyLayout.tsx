@@ -56,22 +56,6 @@ export default function PolicyLayout({
                 </span>
               </div>
             </Link>
-
-            {universityContext && (
-              <>
-                <span className="text-slate-300 text-lg hidden sm:inline">|</span>
-                <div className="hidden sm:flex flex-col">
-                  <span className="text-xs font-bold text-slate-700">
-                    {universityContext.name}
-                  </span>
-                  <span className="text-[10px] font-semibold text-emerald-600">
-                    {universityContext.relationship === "VBIMT"
-                      ? "Independent Student Guidance Partner"
-                      : "Authorized Admission Partner"}
-                  </span>
-                </div>
-              </>
-            )}
           </div>
 
           <nav className="flex items-center gap-3 sm:gap-6 text-xs sm:text-sm font-semibold">
