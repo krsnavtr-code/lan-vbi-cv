@@ -9,7 +9,7 @@ export default function TermsConditionsContent() {
           1. Terms of Use &amp; Acceptance
         </h2>
         <p className="mb-3">
-          Welcome to <strong>vbimt</strong>. These Terms &amp; Conditions (&quot;Terms&quot;) govern your access to and use of our educational portal (<a href="https://vbimt.org.in" className="text-blue-700 underline">vbimt.org.in</a>) and all related subdomains and landing pages.
+          Welcome to <strong>vbimt</strong>. These Terms &amp; Conditions (&quot;Terms&quot;) govern your access to and use of our educational portal (<a href="" className="text-blue-700 underline">vbimt.org.in</a>) and all related subdomains and landing pages.
         </p>
         <p>
           By accessing this website, submitting an inquiry, or consulting with our academic advisors, you acknowledge that you have read, understood, and agreed to be legally bound by these Terms and our Privacy Policy. If you do not agree with any part of these Terms, please do not use this portal.

@@ -70,8 +70,8 @@ export default function AboutUsContent() {
             <span className="font-semibold text-slate-500 uppercase tracking-wider text-[10px] block">
               Official Website:
             </span>
-            <a href="https://vbimt.org.in" target="_blank" rel="noopener noreferrer" className="text-blue-700 font-medium hover:underline">
-              https://vbimt.org.in
+            <a href="" target="_blank" rel="noopener noreferrer" className="text-blue-700 font-medium hover:underline">
+              
             </a>
           </div>
         </div>

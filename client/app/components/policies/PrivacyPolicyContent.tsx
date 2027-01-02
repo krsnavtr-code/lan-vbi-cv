@@ -9,7 +9,7 @@ export default function PrivacyPolicyContent() {
           1. Introduction &amp; Scope
         </h2>
         <p className="mb-3">
-          This Privacy Policy outlines how <strong>vbimt</strong> (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) collects, processes, stores, and protects the personal and academic information you share with us through our website (<a href="https://vbimt.org.in" className="text-blue-700 underline">vbimt.org.in</a>) and its associated educational landing pages and subdomains.
+          This Privacy Policy outlines how <strong>vbimt</strong> (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) collects, processes, stores, and protects the personal and academic information you share with us through our website (<a href="" className="text-blue-700 underline">vbimt.org.in</a>) and its associated educational landing pages and subdomains.
         </p>
         <p>
           We are committed to maintaining the confidentiality, integrity, and security of your personal information in strict accordance with the <em>Information Technology Act, 2000</em>, the <em>Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 (SPDI Rules)</em>, and applicable digital advertising guidelines.
