@@ -50,7 +50,7 @@ export default function PrivacyPolicyContent() {
           <li>To verify your eligibility for chosen online degree programs (such as Online MBA, MCA, BBA).</li>
           <li>To provide free, comprehensive academic counseling and guide you through the university admission process.</li>
           <li>
-            To transmit application details to <strong>authorized partner universities</strong> (specifically VBIMT / VBIMT) upon your explicit request and consent.
+            To process your application and enquiry with the <strong>VBIMT admissions team</strong> upon your explicit request and consent.
           </li>
           <li>To send course brochures, fee schedules, scholarship opportunities, EMI payment guidelines, and important admission deadline alerts via Phone Call, WhatsApp, SMS, or Email.</li>
           <li>To enhance our portal functionality, optimize user experience, and ensure system security.</li>
