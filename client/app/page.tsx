@@ -5,7 +5,7 @@ export default function RootPage() {
     <div className="min-h-screen bg-linear-to-br from-[#0b1f44] via-[#132f63] to-[#0b1f44] text-white flex items-center justify-center p-4 font-sans">
       <div className="w-full max-w-lg bg-white text-[#13223b] rounded-3xl shadow-2xl p-8 sm:p-10 text-center border-t-4 border-[#ffc21c]">
         <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-50 text-amber-800 text-xs font-black uppercase tracking-wider mb-4 border border-amber-200">
-          VBIMT · Admissions 2026
+          VBIMT · Admissions 2027
         </div>
 
         <h1 className="text-2xl sm:text-3xl font-black text-[#0b1f44] tracking-tight mb-3">
