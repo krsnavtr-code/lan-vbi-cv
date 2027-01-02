@@ -7,16 +7,16 @@ interface FooterProps {
 }
 
 export default function Footer({ universityName, programName }: FooterProps) {
-  const isManipal = universityName.toLowerCase().includes("manipal");
-  const isAmity = universityName.toLowerCase().includes("amity");
-  const isIgnou = universityName.toLowerCase().includes("ignou");
+  const isManipal = universityName.toLowerCase().includes("VBIMT");
+  const isAmity = universityName.toLowerCase().includes("VBIMT");
+  const isIgnou = universityName.toLowerCase().includes("VBIMT");
 
   const partnershipType = isManipal
-    ? "manipal"
+    ? "VBIMT"
     : isAmity
-    ? "amity"
+    ? "VBIMT"
     : isIgnou
-    ? "ignou"
+    ? "VBIMT"
     : "general";
 
   return (

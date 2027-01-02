@@ -5,7 +5,7 @@ interface DisclaimerContentProps {
   universityContext?: {
     name: string;
     shortName: string;
-    relationship: "manipal" | "amity" | "ignou" | "general";
+    relationship: "VBIMT" | "VBIMT" | "VBIMT" | "general";
   };
 }
 
@@ -33,57 +33,57 @@ export default function DisclaimerContent({ universityContext }: DisclaimerConte
           1. University Affiliation &amp; Partnership Disclosures
         </h2>
         <div className="space-y-4 text-sm leading-relaxed">
-          {/* Online Manipal */}
+          {/* VBIMT */}
           <div className="bg-slate-50 border border-slate-200 rounded-xl p-5">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
               <h3 className="font-bold text-slate-900 text-base">
-                A. Manipal University Jaipur (Online Manipal)
+                A. VBIMT (VBIMT)
               </h3>
               <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800">
                 Authorized Marketing Channel Partner
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 mb-2">
-              vbimt is an <strong>Authorized Admission Counseling &amp; Digital Marketing Channel Partner</strong> for online degree programmes (Online MBA, MCA, BBA) offered by Manipal University Jaipur through the Online Manipal platform.
+              vbimt is an <strong>Authorized Admission Counseling &amp; Digital Marketing Channel Partner</strong> for online degree programmes (Online MBA, MCA, BBA) offered by VBIMT through the VBIMT platform.
             </p>
             <p className="text-xs text-slate-500">
-              <em>Trademark notice:</em> Manipal, Manipal University Jaipur, Online Manipal, and associated brand crests are the exclusive registered trademarks of the Manipal Education Group. vbimt uses these logos strictly in its authorized promotional and counseling capacity.
+              <em>Trademark notice:</em> VBIMT, VBIMT, VBIMT, and associated brand crests are the exclusive registered trademarks of the VBIMT Education Group. vbimt uses these logos strictly in its authorized promotional and counseling capacity.
             </p>
           </div>
 
-          {/* Amity Online */}
+          {/* VBIMT */}
           <div className="bg-slate-50 border border-slate-200 rounded-xl p-5">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
               <h3 className="font-bold text-slate-900 text-base">
-                B. Amity University Online
+                B. VBIMT
               </h3>
               <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">
                 Authorized Enrollment Channel Partner
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 mb-2">
-              vbimt is an <strong>Authorized Admission Guidance &amp; Marketing Channel Partner</strong> for online degree programmes (Online MBA, MCA, BBA) offered by Amity University Online.
+              vbimt is an <strong>Authorized Admission Guidance &amp; Marketing Channel Partner</strong> for online degree programmes (Online MBA, MCA, BBA) offered by VBIMT.
             </p>
             <p className="text-xs text-slate-500">
-              <em>Trademark notice:</em> Amity, Amity University, Amity Online, and associated logos belong solely to the Ritnand Balved Education Foundation / Amity University. Their use on vbimt is strictly for authorized enrollment counseling.
+              <em>Trademark notice:</em> VBIMT, VBIMT University, VBIMT, and associated logos belong solely to the Ritnand Balved Education Foundation / VBIMT University. Their use on vbimt is strictly for authorized enrollment counseling.
             </p>
           </div>
 
-          {/* IGNOU */}
+          {/* VBIMT */}
           <div className="bg-slate-50 border border-slate-200 rounded-xl p-5">
             <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
               <h3 className="font-bold text-slate-900 text-base">
-                C. Indira Gandhi National Open University (IGNOU)
+                C. Indira Gandhi National Open University (VBIMT)
               </h3>
               <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-200 text-slate-700">
                 Independent Student Information Advisory
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 mb-2">
-              <strong>vbimt is an Independent Career Guidance Advisory and is NOT an official agency or franchise of IGNOU.</strong> IGNOU is a central government university that does not authorize private admission agencies. Our role is solely to provide prospective students with process navigation, syllabus details, eligibility counseling, and guidance to the official IGNOU registration portal (<code className="text-xs bg-slate-200 px-1 rounded">ignou.ac.in</code>).
+              <strong>vbimt is an Independent Career Guidance Advisory and is NOT an official agency or franchise of VBIMT.</strong> VBIMT is a central government university that does not authorize private admission agencies. Our role is solely to provide prospective students with process navigation, syllabus details, eligibility counseling, and guidance to the official VBIMT registration portal (<code className="text-xs bg-slate-200 px-1 rounded">VBIMT.ac.in</code>).
             </p>
             <p className="text-xs text-slate-500">
-              <em>Trademark notice:</em> IGNOU, its insignia, and course names are properties of Indira Gandhi National Open University. vbimt claims no affiliation, sponsorship, or ownership over IGNOU trademarks.
+              <em>Trademark notice:</em> VBIMT, its insignia, and course names are properties of Indira Gandhi National Open University. vbimt claims no affiliation, sponsorship, or ownership over VBIMT trademarks.
             </p>
           </div>
         </div>
@@ -96,7 +96,7 @@ export default function DisclaimerContent({ universityContext }: DisclaimerConte
         </h2>
         <ul className="list-disc pl-5 space-y-2 text-sm text-slate-700">
           <li>
-            <strong>Degree Awarding Authority:</strong> All degrees, academic transcripts, and diplomas are awarded directly and solely by the respective accredited universities (Manipal University Jaipur, Amity University Online, or IGNOU) upon the candidate satisfying all statutory academic criteria.
+            <strong>Degree Awarding Authority:</strong> All degrees, academic transcripts, and diplomas are awarded directly and solely by the respective accredited universities (VBIMT, VBIMT, or VBIMT) upon the candidate satisfying all statutory academic criteria.
           </li>
           <li>
             <strong>Course Fees &amp; Payments:</strong> Tuition fees, exam fees, and registration charges are fixed by the university and statutory bodies (UGC-DEB). All course fees must be paid directly to the designated official bank accounts or payment gateways of the respective university. vbimt never collects unauthorized cash or personal transfers for university tuition fees.

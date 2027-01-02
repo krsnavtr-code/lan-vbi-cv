@@ -57,7 +57,7 @@ export default function LpuOnlineTemplate({ config }: { config: LpuProgramConfig
       qualification: String(form.get("qualification") || "").trim(),
       specialisation: String(form.get("interest") || "").trim(),
       subdomain: config.subdomain,
-      university: "LPU Online",
+      university: "VBIMT Online",
       program: config.program,
       source,
     };
@@ -100,14 +100,14 @@ export default function LpuOnlineTemplate({ config }: { config: LpuProgramConfig
     <div className="min-h-screen bg-white text-[#1b2430] font-sans pb-20 sm:pb-0">
       {/* Top Bar */}
       <div className="bg-[#1b2430] border-t-4 border-[#f58220] text-white text-center py-2 px-3 text-xs sm:text-sm">
-        LPU ONLINE • <b className="text-[#ffd15c]">Explore {config.program} programme details</b>
+        VBIMT ONLINE • <b className="text-[#ffd15c]">Explore {config.program} programme details</b>
       </div>
 
       {/* Header */}
       <header className="w-full max-w-[1200px] mx-auto px-4 sm:px-6 py-3 sm:py-4 flex items-center justify-between gap-3 bg-white border-b border-slate-200">
         <a href="#overview" className="flex items-center min-w-0">
           <span className="text-xl sm:text-2xl font-black tracking-tight text-[#1b2430]">
-            LPU <span className="text-[#f58220]">Online</span>{" "}
+            VBIMT <span className="text-[#f58220]">Online</span>{" "}
             <span className="text-xs font-bold text-slate-500 hidden sm:inline">
               | {config.shortCode} Programme
             </span>
@@ -461,8 +461,8 @@ export default function LpuOnlineTemplate({ config }: { config: LpuProgramConfig
 
       {/* Compliant Footer */}
       <CompliantFooter
-        universityName="LPU Online"
-        universityShortName="LPU Online"
+        universityName="VBIMT Online"
+        universityShortName="VBIMT Online"
         programName={config.program}
         partnershipType="general"
         theme="dark"

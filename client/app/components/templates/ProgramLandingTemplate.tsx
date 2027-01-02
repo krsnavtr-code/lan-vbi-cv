@@ -53,7 +53,7 @@ export default function ProgramLandingTemplate({
   };
 
   const programName = content.programName || "Online MBA 2026";
-  const universityName = content.universityName || "Manipal University Online";
+  const universityName = content.universityName || "VBIMT University Online";
   const badge = content.badge || "ADMISSIONS OPEN FOR UPCOMING SESSION";
   const heroTitle =
     content.heroTitle ||
@@ -725,12 +725,12 @@ export default function ProgramLandingTemplate({
         universityName={universityName}
         programName={programName}
         partnershipType={
-          universityName.toLowerCase().includes("manipal")
-            ? "manipal"
-            : universityName.toLowerCase().includes("amity")
-            ? "amity"
-            : universityName.toLowerCase().includes("ignou")
-            ? "ignou"
+          universityName.toLowerCase().includes("VBIMT")
+            ? "VBIMT"
+            : universityName.toLowerCase().includes("VBIMT")
+            ? "VBIMT"
+            : universityName.toLowerCase().includes("VBIMT")
+            ? "VBIMT"
             : "general"
         }
         theme="white"

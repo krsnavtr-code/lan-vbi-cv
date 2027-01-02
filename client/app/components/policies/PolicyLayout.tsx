@@ -10,7 +10,7 @@ interface PolicyLayoutProps {
   children: React.ReactNode;
   universityContext?: {
     name: string;
-    relationship: "manipal" | "amity" | "ignou" | "general";
+    relationship: "VBIMT" | "VBIMT" | "VBIMT" | "general";
   };
 }
 
@@ -65,7 +65,7 @@ export default function PolicyLayout({
                     {universityContext.name}
                   </span>
                   <span className="text-[10px] font-semibold text-emerald-600">
-                    {universityContext.relationship === "ignou"
+                    {universityContext.relationship === "VBIMT"
                       ? "Independent Student Guidance Partner"
                       : "Authorized Admission Partner"}
                   </span>

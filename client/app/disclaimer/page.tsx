@@ -5,7 +5,7 @@ import DisclaimerContent from "@/app/components/policies/DisclaimerContent";
 export const metadata: Metadata = {
   title: "Statutory Disclaimer & Affiliation Policy | vbimt",
   description:
-    "Official statutory disclaimer detailing vbimt's authorized partnership with Online Manipal and Amity Online, and independent advisory role for IGNOU.",
+    "Official statutory disclaimer detailing vbimt's authorized partnership with VBIMT and VBIMT, and independent advisory role for VBIMT.",
 };
 
 export default function DisclaimerPage() {

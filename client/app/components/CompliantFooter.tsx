@@ -6,12 +6,12 @@ export interface CompliantFooterProps {
   universityName?: string;
   universityShortName?: string;
   programName?: string;
-  partnershipType?: "manipal" | "amity" | "ignou" | "general";
+  partnershipType?: "VBIMT" | "VBIMT" | "VBIMT" | "general";
   theme?: "dark" | "navy" | "slate" | "white";
 }
 
 export default function CompliantFooter({
-  universityName = "Online Manipal & Amity Online",
+  universityName = "VBIMT & VBIMT",
   universityShortName = "Explore Universities",
   programName = "Higher Education Degree Programmes",
   partnershipType = "general",

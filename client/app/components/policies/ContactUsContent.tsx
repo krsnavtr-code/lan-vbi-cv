@@ -177,13 +177,13 @@ export default function ContactUsContent() {
                 className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-hidden focus:border-blue-600"
               >
                 <option value="" disabled>Select Programme</option>
-                <option value="Online MBA - Online Manipal">Online MBA (Online Manipal - MUJ)</option>
-                <option value="Online MCA - Online Manipal">Online MCA (Online Manipal - MUJ)</option>
-                <option value="Online BBA - Online Manipal">Online BBA (Online Manipal - MUJ)</option>
-                <option value="Online MBA - Amity Online">Online MBA (Amity University Online)</option>
-                <option value="Online MCA - Amity Online">Online MCA (Amity University Online)</option>
-                <option value="Online BBA - Amity Online">Online BBA (Amity University Online)</option>
-                <option value="Online MBA - IGNOU">Online MBA (IGNOU Guidance)</option>
+                <option value="Online MBA - VBIMT">Online MBA (VBIMT - MUJ)</option>
+                <option value="Online MCA - VBIMT">Online MCA (VBIMT - MUJ)</option>
+                <option value="Online BBA - VBIMT">Online BBA (VBIMT - MUJ)</option>
+                <option value="Online MBA - VBIMT">Online MBA (VBIMT)</option>
+                <option value="Online MCA - VBIMT">Online MCA (VBIMT)</option>
+                <option value="Online BBA - VBIMT">Online BBA (VBIMT)</option>
+                <option value="Online MBA - VBIMT">Online MBA (VBIMT Guidance)</option>
                 <option value="Other Higher Education Query">Other Higher Education Query</option>
               </select>
             </div>

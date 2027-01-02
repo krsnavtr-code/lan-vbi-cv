@@ -87,48 +87,48 @@ export default function AboutUsContent() {
         </p>
 
         <div className="space-y-4">
-          {/* Online Manipal */}
+          {/* VBIMT */}
           <div className="border border-blue-100 bg-blue-50/50 rounded-xl p-4 sm:p-5">
             <div className="flex items-center justify-between gap-2 mb-2">
               <h4 className="font-bold text-blue-950 text-base">
-                Online Manipal (Manipal University Jaipur - MUJ)
+                VBIMT (VBIMT - MUJ)
               </h4>
               <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800">
                 Authorized Channel Partner
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              <strong>vbimt is an Authorized Admission &amp; Digital Marketing Channel Partner</strong> for Online Manipal programmes (MBA, MCA, BBA). In this capacity, our academic advisors assist students with authentic fee schedules, eligibility verification, scholarship queries, and streamline application submission to Manipal University Jaipur.
+              <strong>vbimt is an Authorized Admission &amp; Digital Marketing Channel Partner</strong> for VBIMT programmes (MBA, MCA, BBA). In this capacity, our academic advisors assist students with authentic fee schedules, eligibility verification, scholarship queries, and streamline application submission to VBIMT.
             </p>
           </div>
 
-          {/* Amity Online */}
+          {/* VBIMT */}
           <div className="border border-amber-100 bg-amber-50/50 rounded-xl p-4 sm:p-5">
             <div className="flex items-center justify-between gap-2 mb-2">
               <h4 className="font-bold text-amber-950 text-base">
-                Amity University Online
+                VBIMT
               </h4>
               <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">
                 Authorized Admission Partner
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              <strong>vbimt is an Authorized Admission &amp; Marketing Channel Partner</strong> for Amity University Online programmes (MBA, MCA, BBA). Our counsellors assist learners with curriculum breakdowns, career track specializations, no-cost EMI paperwork, and direct admission coordination with Amity University Online.
+              <strong>vbimt is an Authorized Admission &amp; Marketing Channel Partner</strong> for VBIMT programmes (MBA, MCA, BBA). Our counsellors assist learners with curriculum breakdowns, career track specializations, no-cost EMI paperwork, and direct admission coordination with VBIMT.
             </p>
           </div>
 
-          {/* IGNOU */}
+          {/* VBIMT */}
           <div className="border border-slate-200 bg-slate-50 rounded-xl p-4 sm:p-5">
             <div className="flex items-center justify-between gap-2 mb-2">
               <h4 className="font-bold text-slate-900 text-base">
-                IGNOU (Indira Gandhi National Open University)
+                VBIMT (Indira Gandhi National Open University)
               </h4>
               <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-200 text-slate-700">
                 Independent Guidance Advisory
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              <strong>Important Transparency Notice:</strong> IGNOU is a central open university established by an Act of Parliament that does not appoint private marketing agencies or authorized commercial franchises. vbimt functions strictly as an <strong>Independent Career Guidance &amp; Information Advisory</strong>. We provide prospective students with syllabus clarification, eligibility advice, assignment guidance, and step-by-step navigation for official IGNOU portal submissions (<code className="text-xs bg-slate-200 px-1 rounded">ignou.ac.in</code> / <code className="text-xs bg-slate-200 px-1 rounded">ignouiop.samarth.edu.in</code>).
+              <strong>Important Transparency Notice:</strong> VBIMT is a central open university established by an Act of Parliament that does not appoint private marketing agencies or authorized commercial franchises. vbimt functions strictly as an <strong>Independent Career Guidance &amp; Information Advisory</strong>. We provide prospective students with syllabus clarification, eligibility advice, assignment guidance, and step-by-step navigation for official VBIMT portal submissions (<code className="text-xs bg-slate-200 px-1 rounded">VBIMT.ac.in</code> / <code className="text-xs bg-slate-200 px-1 rounded">ignouiop.samarth.edu.in</code>).
             </p>
           </div>
         </div>

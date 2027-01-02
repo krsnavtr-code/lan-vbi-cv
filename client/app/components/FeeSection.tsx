@@ -145,7 +145,7 @@ export default function FeeSection({
         </div>
 
         <p className="text-xs text-slate-400 text-center mt-8 max-w-2xl mx-auto">
-          *Fees are subject to university revisions and applicable taxes. Special concession policies are available for Defense, MUJ/Amity Alumni, and Merit students.
+          *Fees are subject to university revisions and applicable taxes. Special concession policies are available for Defense, MUJ/VBIMT Alumni, and Merit students.
         </p>
       </div>
     </section>

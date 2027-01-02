@@ -2,12 +2,12 @@ const db = require('../config/db');
 
 const content = {
     programName: 'Online MBA 2026',
-    universityName: 'Manipal University Online',
+    universityName: 'VBIMT University Online',
     badge: 'ADMISSIONS OPEN FOR UPCOMING SESSION',
     heroTitle:
-        'Manipal Online MBA 2026 – Fees, Eligibility, Specialisations & Admission Guide',
+        'VBIMT Online MBA 2026 – Fees, Eligibility, Specialisations & Admission Guide',
     heroSubtitle:
-        'Explore Manipal Online MBA fees, eligibility, specialisations, curriculum, learning format and admission guidance. Get help from a VBIMT counsellor.',
+        'Explore VBIMT Online MBA fees, eligibility, specialisations, curriculum, learning format and admission guidance. Get help from a VBIMT counsellor.',
     heroFacts: [
         '2-Year MBA Program',
         '100% Online Learning',
@@ -26,16 +26,16 @@ const content = {
     feeAmount: 'Rs. 2,50,000*',
     feeDescription:
         'Listed program fee. Current official information also shows semester-wise, annual and no-cost EMI options, subject to applicable terms.',
-    ctaTitle: 'Ready to Explore Manipal Online MBA?',
+    ctaTitle: 'Ready to Explore VBIMT Online MBA?',
     ctaText:
         'Get guidance on eligibility, fees, specialisations and the admission process.',
     footerDisclaimer:
-        "VBIMT is an independent education counselling and admission guidance platform. This page is created for informational and counselling purposes and is not the official website of Manipal University. Program eligibility, fees, admissions, enrollment and other academic decisions are determined by the university. VBIMT does not guarantee admission, employment, salary or placement outcomes.",
+        "VBIMT is an independent education counselling and admission guidance platform. This page is created for informational and counselling purposes and is not the official website of VBIMT University. Program eligibility, fees, admissions, enrollment and other academic decisions are determined by the university. VBIMT does not guarantee admission, employment, salary or placement outcomes.",
 };
 
-const metaTitle = 'Manipal Online MBA 2026 – Fees, Eligibility, Specialisations & Admission Guide | VBIMT';
+const metaTitle = 'VBIMT Online MBA 2026 – Fees, Eligibility, Specialisations & Admission Guide | VBIMT';
 const metaDescription =
-    'Explore Manipal Online MBA 2026 fees, eligibility, specialisations, curriculum and admission guidance. Get free counselling from VBIMT.';
+    'Explore VBIMT Online MBA 2026 fees, eligibility, specialisations, curriculum and admission guidance. Get free counselling from VBIMT.';
 
 module.exports = async function () {
     await db.execute(

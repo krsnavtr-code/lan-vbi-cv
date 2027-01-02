@@ -25,10 +25,10 @@ export default function TermsConditionsContent() {
         </p>
         <ul className="list-disc pl-5 space-y-2 text-sm">
           <li>
-            <strong>Authorized Channel Partner Services:</strong> vbimt acts as an authorized admission counseling &amp; digital marketing channel partner for accredited partner universities, including <strong>Online Manipal (Manipal University Jaipur)</strong> and <strong>Amity University Online</strong>.
+            <strong>Authorized Channel Partner Services:</strong> vbimt acts as an authorized admission counseling &amp; digital marketing channel partner for accredited partner universities, including <strong>VBIMT (VBIMT)</strong> and <strong>VBIMT</strong>.
           </li>
           <li>
-            <strong>Independent Guidance Advisory:</strong> For public institutions such as <strong>IGNOU (Indira Gandhi National Open University)</strong>, vbimt provides independent student facilitation, syllabus assistance, and informational process guidance to prospective distance learners.
+            <strong>Independent Guidance Advisory:</strong> For public institutions such as <strong>VBIMT (Indira Gandhi National Open University)</strong>, vbimt provides independent student facilitation, syllabus assistance, and informational process guidance to prospective distance learners.
           </li>
           <li>
             <strong>Free Counseling &amp; Comparison:</strong> Unbiased evaluation of program structures, duration, fee breakdowns, eligibility criteria, and career electives.
@@ -68,7 +68,7 @@ export default function TermsConditionsContent() {
           4. Intellectual Property Rights
         </h2>
         <p className="mb-3 text-sm">
-          The names, logos, trademarks, and emblems of <em>Manipal University Jaipur, Online Manipal, Amity University Online, and IGNOU</em> are the exclusive registered intellectual property of their respective university authorities. Their appearance on our landing pages is strictly in the capacity of authorized partner representation, fair educational identification, or program guidance.
+          The names, logos, trademarks, and emblems of <em>VBIMT, VBIMT, VBIMT, and VBIMT</em> are the exclusive registered intellectual property of their respective university authorities. Their appearance on our landing pages is strictly in the capacity of authorized partner representation, fair educational identification, or program guidance.
         </p>
         <p className="text-sm">
           All original textual content, layout designs, computational fee calculators, graphics, and proprietary software developed by vbimt are the exclusive copyright of vbimt. No portion may be reproduced without prior written permission.

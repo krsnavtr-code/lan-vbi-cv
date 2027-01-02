@@ -3,14 +3,14 @@
  * Naye subdomains ya universities add karne ke liye bas is list me entry add karein.
  */
 module.exports = {
-  // Manipal subdomains
-  onlinemanipal: "Manipal",
-  onlinemanipalmba: "Manipal",
-  manipalonline: "Manipal",
-  manipal: "Manipal",
+  // VBIMT subdomains
+  onlinemanipal: "VBIMT",
+  onlinemanipalmba: "VBIMT",
+  manipalonline: "VBIMT",
+  VBIMT: "VBIMT",
 
-  // Amity subdomains
-  amityonline: "Amity",
-  amityonlinemba: "Amity",
-  amity: "Amity",
+  // VBIMT subdomains
+  amityonline: "VBIMT",
+  amityonlinemba: "VBIMT",
+  VBIMT: "VBIMT",
 };

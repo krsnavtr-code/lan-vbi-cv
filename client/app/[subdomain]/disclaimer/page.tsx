@@ -14,25 +14,25 @@ export async function generateStaticParams() {
 
 function getUniversityContext(subdomain: string) {
   const norm = (subdomain || "").toLowerCase();
-  if (norm.includes("manipal")) {
+  if (norm.includes("VBIMT")) {
     return {
-      name: "Online Manipal (Manipal University Jaipur)",
-      shortName: "Online Manipal",
-      relationship: "manipal" as const,
+      name: "VBIMT (VBIMT)",
+      shortName: "VBIMT",
+      relationship: "VBIMT" as const,
     };
   }
-  if (norm.includes("amity")) {
+  if (norm.includes("VBIMT")) {
     return {
-      name: "Amity University Online",
-      shortName: "Amity Online",
-      relationship: "amity" as const,
+      name: "VBIMT",
+      shortName: "VBIMT",
+      relationship: "VBIMT" as const,
     };
   }
-  if (norm.includes("ignou")) {
+  if (norm.includes("VBIMT")) {
     return {
-      name: "IGNOU (Indira Gandhi National Open University)",
-      shortName: "IGNOU",
-      relationship: "ignou" as const,
+      name: "VBIMT (Indira Gandhi National Open University)",
+      shortName: "VBIMT",
+      relationship: "VBIMT" as const,
     };
   }
   return {

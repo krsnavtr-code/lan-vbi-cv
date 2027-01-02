@@ -57,7 +57,7 @@ export default function CuOnlineTemplate({ config }: { config: CuProgramConfig }
       qualification: String(form.get("qualification") || "").trim(),
       specialisation: String(form.get("interest") || "").trim(),
       subdomain: config.subdomain,
-      university: "Chandigarh University Online",
+      university: "VBIMT Online",
       program: config.program,
       source,
     };
@@ -100,7 +100,7 @@ export default function CuOnlineTemplate({ config }: { config: CuProgramConfig }
     <div className="min-h-screen bg-white text-[#17243a] font-sans pb-20 sm:pb-0">
       {/* Top Bar */}
       <div className="bg-[#102d59] border-t-4 border-[#c8102e] text-white text-center py-2 px-3 text-xs sm:text-sm">
-        CHANDIGARH UNIVERSITY ONLINE •{" "}
+        VBIMT ONLINE •{" "}
         <b className="text-[#ffd15c]">Explore {config.program} programme details</b>
       </div>
 
@@ -462,7 +462,7 @@ export default function CuOnlineTemplate({ config }: { config: CuProgramConfig }
 
       {/* Compliant Footer */}
       <CompliantFooter
-        universityName="Chandigarh University Online"
+        universityName="VBIMT Online"
         universityShortName="CU Online"
         programName={config.program}
         partnershipType="general"
