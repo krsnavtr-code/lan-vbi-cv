@@ -86,6 +86,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         {/* End Google Tag Manager (noscript) */}
         {children}
         <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-MR5BGBFW"
+          strategy="afterInteractive"
+        />
+        <Script
+          id="vbimt-gtag-init"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+            `,
+          }}
+        />
+        <Script
           id="cv-utm-tracker"
           strategy="afterInteractive"
           dangerouslySetInnerHTML={{
