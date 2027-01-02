@@ -114,6 +114,7 @@ export default function MbaLandingPage() {
     state: "",
     specialisation: "Marketing Management",
   });
+  const [consent, setConsent] = useState(true);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
   const [openFaq, setOpenFaq] = useState<number | null>(0);
@@ -140,6 +141,10 @@ export default function MbaLandingPage() {
     }
     if (!formData.email.includes("@")) {
       setError("Please enter a valid email address.");
+      return;
+    }
+    if (!consent) {
+      setError("Please accept the privacy policy to submit your enquiry.");
       return;
     }
 
@@ -298,11 +303,16 @@ export default function MbaLandingPage() {
                 <div>
                   <input
                     type="tel"
+                    inputMode="numeric"
+                    maxLength={10}
                     required
                     placeholder="10-Digit Mobile Number *"
                     value={formData.phone}
                     onChange={(e) =>
-                      setFormData({ ...formData, phone: e.target.value })
+                      setFormData({
+                        ...formData,
+                        phone: e.target.value.replace(/\D/g, "").slice(0, 10),
+                      })
                     }
                     className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#0b1f44]"
                   />
@@ -354,6 +364,35 @@ export default function MbaLandingPage() {
                     ))}
                   </select>
                 </div>
+
+                <label className="flex items-start gap-2 text-[11px] text-slate-600 cursor-pointer leading-snug">
+                  <input
+                    type="checkbox"
+                    checked={consent}
+                    onChange={(e) => setConsent(e.target.checked)}
+                    className="mt-0.5 accent-[#0b1f44]"
+                  />
+                  <span>
+                    I authorize VBIMT to contact me via Call/WhatsApp/Email
+                    regarding Online MBA admissions, and I agree to the{" "}
+                    <a
+                      href="/privacy-policy"
+                      target="_blank"
+                      className="text-[#0b1f44] underline font-semibold"
+                    >
+                      Privacy Policy
+                    </a>{" "}
+                    &amp;{" "}
+                    <a
+                      href="/terms-and-conditions"
+                      target="_blank"
+                      className="text-[#0b1f44] underline font-semibold"
+                    >
+                      Terms
+                    </a>
+                    .
+                  </span>
+                </label>
 
                 <button
                   type="submit"
