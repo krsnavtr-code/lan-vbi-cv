@@ -49,7 +49,7 @@ export default function Navbar({
             href="#top"
             className="flex items-center text-2xl font-black tracking-tight"
           >
-            <span className="text-[#0066ff]">College</span><span className="text-[#ee4231]">Vihar</span>
+            <span className="text-[#0066ff]">VBIMT</span>
           </a>
           <span className="hidden sm:inline-block h-6 w-px bg-slate-200"></span>
           <div className="hidden sm:flex flex-col">

@@ -22,10 +22,10 @@ export default function CompliantFooter({
     theme === "navy"
       ? "bg-[#0b1f44] text-[#c9d8ee] border-white/10"
       : theme === "slate"
-      ? "bg-slate-950 text-slate-400 border-slate-800"
-      : theme === "white"
-      ? "bg-white text-slate-700 border-slate-200"
-      : "bg-[#0c1322] text-slate-300 border-white/10";
+        ? "bg-slate-950 text-slate-400 border-slate-800"
+        : theme === "white"
+          ? "bg-white text-slate-700 border-slate-200"
+          : "bg-[#0c1322] text-slate-300 border-white/10";
 
   return (
     <footer className={`pt-12 pb-24 sm:pb-12 border-t text-xs ${bgClass} transition-colors`}>
@@ -36,18 +36,8 @@ export default function CompliantFooter({
           <div className="md:col-span-2 space-y-3">
             <div className="flex items-center gap-2.5">
               <span className="text-xl sm:text-2xl font-black tracking-tight">
-                <span className="text-[#0066ff]">College</span><span className="text-[#ee4231]">Vihar</span>
-              </span>
-              <span className={isDark ? "text-slate-500" : "text-slate-400"}>|</span>
-              <span className={`text-[11px] font-bold px-2 py-0.5 rounded-full ${
-                isDark
-                  ? "bg-emerald-500/20 text-emerald-400 border border-emerald-500/30"
-                  : "bg-emerald-50 text-emerald-800 border border-emerald-300"
-              }`}>
-                Independent Counselling Platform
-              </span>
+                <span className="text-[#0066ff]">Vbimt</span></span>
             </div>
-
             <p className={`text-xs ${isDark ? "text-slate-400" : "text-slate-600"} max-w-lg leading-relaxed`}>
               <strong className={isDark ? "text-slate-200" : "text-slate-900"}>vbimt</strong> is an independent educational counselling platform and is not affiliated with any university. We guide learners through online degree programmes with verified fee structures, EMI assistance, and career-aligned specialisations.
             </p>
@@ -117,87 +107,13 @@ export default function CompliantFooter({
               </li>
             </ul>
           </div>
-
-          {/* Column 3: Partner Programmes */}
-          <div className="space-y-3">
-            <h4 className={`${isDark ? "text-white" : "text-slate-900 font-black"} text-sm tracking-wide uppercase text-[11px]`}>
-              Explore Online Degrees
-            </h4>
-            <ul className={`space-y-1.5 text-xs ${isDark ? "text-slate-400" : "text-slate-600"}`}>
-              <li>
-                <a
-                  href="https://onlinemanipalmba.vbimt.org.in"
-                  className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
-                >
-                  Online Manipal MBA (MUJ)
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://onlinemanipalmca.vbimt.org.in"
-                  className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
-                >
-                  Online Manipal MCA (MUJ)
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://onlinemanipalbba.vbimt.org.in"
-                  className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
-                >
-                  Online Manipal BBA (MUJ)
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://amityonlinemba.vbimt.org.in"
-                  className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
-                >
-                  Amity University Online MBA
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://amityonlinemca.vbimt.org.in"
-                  className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
-                >
-                  Amity University Online MCA
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://amityonlinebba.vbimt.org.in"
-                  className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
-                >
-                  Amity University Online BBA
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://ignouonlinemba.vbimt.org.in"
-                  className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
-                >
-                  IGNOU Online MBA Advisory
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://ignouonlinemca.vbimt.org.in"
-                  className={`${isDark ? "hover:text-white" : "hover:text-slate-900 font-medium"} transition-colors`}
-                >
-                  IGNOU Online MCA Advisory
-                </a>
-              </li>
-            </ul>
-          </div>
         </div>
 
         {/* Row 2: Mandatory Statutory Disclaimer Box */}
-        <div className={`border rounded-2xl p-5 sm:p-6 text-[11px] leading-relaxed space-y-2.5 ${
-          isDark
+        <div className={`border rounded-2xl p-5 sm:p-6 text-[11px] leading-relaxed space-y-2.5 ${isDark
             ? "bg-white/5 border-white/10 text-slate-300"
             : "bg-amber-50/70 border-amber-200 text-slate-800 shadow-sm"
-        }`}>
+          }`}>
           <div className={`flex items-center gap-2 ${isDark ? "text-white" : "text-slate-900"} font-bold text-xs uppercase tracking-wider`}>
             <span className="text-amber-500">⚠️</span>
             <span>Mandatory Statutory &amp; Partnership Disclaimer:</span>

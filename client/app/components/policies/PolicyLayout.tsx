@@ -45,11 +45,11 @@ export default function PolicyLayout({
           <div className="flex items-center gap-3">
             <Link href="/" className="flex items-center gap-2 group">
               <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-[#0a2540] to-[#155ca4] flex items-center justify-center text-white font-black text-lg shadow-sm">
-                CV
+                VB
               </div>
               <div className="flex flex-col">
                 <span className="text-xl sm:text-2xl font-black tracking-tight leading-none">
-                  <span className="text-[#0066ff]">College</span><span className="text-[#ee4231]">Vihar</span>
+                  <span className="text-[#0066ff]">VBIMT</span>
                 </span>
                 <span className="text-[10px] font-bold text-slate-500 tracking-wider uppercase">
                   Admissions Advisory
@@ -134,7 +134,7 @@ export default function PolicyLayout({
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pb-6 border-b border-slate-800 text-center sm:text-left">
             <div>
               <div className="text-lg font-black">
-                <span className="text-[#0066ff]">College</span><span className="text-[#ee4231]">Vihar</span>
+                <span className="text-[#0066ff]">VBIMT</span>
               </div>
               <p className="text-xs text-slate-400 mt-0.5">
                 Authorized Admission & Marketing Partner for Premier Universities

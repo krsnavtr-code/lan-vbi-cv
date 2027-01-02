@@ -292,7 +292,7 @@ export default function ProgramLandingTemplate({
       <header className="sticky top-0 z-50 bg-white border-b border-[#e3e8f0]">
         <div className="w-[min(1180px,92%)] mx-auto h-[68px] flex items-center justify-between">
           <a className="text-2xl font-extrabold text-[#1565c0]" href="/">
-            College<span className="text-[#ef3e35]">Vihar</span>
+            VBIMT
           </a>
           <nav className="hidden md:flex gap-6 text-sm font-semibold items-center">
             {navLinks.map((link) => (
