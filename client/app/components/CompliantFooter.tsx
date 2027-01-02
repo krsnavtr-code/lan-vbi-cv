@@ -101,20 +101,13 @@ export default function CompliantFooter({
           </div>
         </div>
 
-          <p className={`${isDark ? "text-slate-400" : "text-slate-600"} text-[10px]`}>
-            Statutory Notice: All university tuition fees must be deposited directly to the official accounts of the respective awarding university. vbimt offers free counselling; university fees are separate. We never collect unauthorized personal transfers.
-          </p>
-        </div>
-
-        {/* Row 3: Bottom Copyright & Verification Line */}
+        {/* Row 3: Bottom Copyright Line */}
         <div className={`flex flex-col sm:flex-row items-center justify-between gap-4 pt-2 text-[11px] ${isDark ? "text-slate-400" : "text-slate-600"} text-center sm:text-left`}>
           <div>
-            © {new Date().getFullYear()} <strong className={isDark ? "text-slate-200" : "text-slate-900"}>vbimt</strong>. All Rights Reserved. Independent Higher Education Counselling Platform.
+            © {new Date().getFullYear()} <strong className={isDark ? "text-slate-200" : "text-slate-900"}>VBIMT</strong>. All Rights Reserved.
           </div>
           <div className="flex items-center gap-3">
-            <span className={isDark ? "text-slate-300" : "text-slate-600"}>ISO 9001:2015 Process Aligned</span>
-            <span>•</span>
-            <span className={`${isDark ? "text-emerald-400" : "text-emerald-700"} font-semibold`}>Independent Counselling</span>
+            <span className={isDark ? "text-slate-300" : "text-slate-600"}>Online MBA Admissions 2027</span>
           </div>
         </div>
       </div>
