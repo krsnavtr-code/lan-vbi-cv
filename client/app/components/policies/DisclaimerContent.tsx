@@ -21,7 +21,7 @@ export default function DisclaimerContent({ universityContext }: DisclaimerConte
               Mandatory Statutory &amp; Institutional Disclosure
             </h3>
             <p className="text-xs sm:text-sm text-amber-900 leading-relaxed">
-              This webpage is operated by <strong>vbimt</strong> (Higher Education Advisory &amp; Digital Admission Guidance Service). <strong>vbimt is NOT a university, autonomous college, or degree-awarding entity.</strong> We operate as an educational consultancy and authorized admissions channel partner.
+              This webpage is operated by <strong>vbimt</strong> (Higher Education Advisory &amp; Digital Admission Guidance Service). <strong>vbimt is NOT a university, autonomous college, or degree-awarding entity.</strong> We operate as an educational consultancy and authorized admissions VBIMT.
             </p>
           </div>
         </div>
@@ -40,11 +40,11 @@ export default function DisclaimerContent({ universityContext }: DisclaimerConte
                 A. VBIMT (VBIMT)
               </h3>
               <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800">
-                Authorized Marketing Channel Partner
+                Authorized Marketing VBIMT
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 mb-2">
-              vbimt is an <strong>Authorized Admission Counseling &amp; Digital Marketing Channel Partner</strong> for online degree programmes (Online MBA, MCA, BBA) offered by VBIMT through the VBIMT platform.
+              vbimt is an <strong>Authorized Admission Counseling &amp; Digital Marketing VBIMT</strong> for online degree programmes (Online MBA, MCA, BBA) offered by VBIMT through the VBIMT platform.
             </p>
             <p className="text-xs text-slate-500">
               <em>Trademark notice:</em> VBIMT, VBIMT, VBIMT, and associated brand crests are the exclusive registered trademarks of the VBIMT Education Group. vbimt uses these logos strictly in its authorized promotional and counseling capacity.
@@ -58,11 +58,11 @@ export default function DisclaimerContent({ universityContext }: DisclaimerConte
                 B. VBIMT
               </h3>
               <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800">
-                Authorized Enrollment Channel Partner
+                Authorized Enrollment VBIMT
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 mb-2">
-              vbimt is an <strong>Authorized Admission Guidance &amp; Marketing Channel Partner</strong> for online degree programmes (Online MBA, MCA, BBA) offered by VBIMT.
+              vbimt is an <strong>Authorized Admission Guidance &amp; Marketing VBIMT</strong> for online degree programmes (Online MBA, MCA, BBA) offered by VBIMT.
             </p>
             <p className="text-xs text-slate-500">
               <em>Trademark notice:</em> VBIMT, VBIMT University, VBIMT, and associated logos belong solely to the Ritnand Balved Education Foundation / VBIMT University. Their use on vbimt is strictly for authorized enrollment counseling.

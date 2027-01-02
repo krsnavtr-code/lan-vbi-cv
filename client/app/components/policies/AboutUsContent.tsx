@@ -37,7 +37,7 @@ export default function AboutUsContent() {
               Nature of Business:
             </span>
             <span className="text-slate-800">
-              Higher Education Advisory, Admission Guidance &amp; Authorized University Channel Partner
+              Higher Education Advisory, Admission Guidance &amp; Authorized University VBIMT
             </span>
           </div>
           <div className="space-y-1 md:col-span-2">
@@ -94,11 +94,11 @@ export default function AboutUsContent() {
                 VBIMT (VBIMT - MUJ)
               </h4>
               <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800">
-                Authorized Channel Partner
+                VBIMT Admissions
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              <strong>vbimt is an Authorized Admission &amp; Digital Marketing Channel Partner</strong> for VBIMT programmes (MBA, MCA, BBA). In this capacity, our academic advisors assist students with authentic fee schedules, eligibility verification, scholarship queries, and streamline application submission to VBIMT.
+              <strong>vbimt is an Authorized Admission &amp; Digital Marketing VBIMT</strong> for VBIMT programmes (MBA, MCA, BBA). In this capacity, our academic advisors assist students with authentic fee schedules, eligibility verification, scholarship queries, and streamline application submission to VBIMT.
             </p>
           </div>
 
@@ -113,7 +113,7 @@ export default function AboutUsContent() {
               </span>
             </div>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              <strong>vbimt is an Authorized Admission &amp; Marketing Channel Partner</strong> for VBIMT programmes (MBA, MCA, BBA). Our counsellors assist learners with curriculum breakdowns, career track specializations, no-cost EMI paperwork, and direct admission coordination with VBIMT.
+              <strong>vbimt is an VBIMT Admissions</strong> for VBIMT programmes (MBA, MCA, BBA). Our counsellors assist learners with curriculum breakdowns, career track specializations, no-cost EMI paperwork, and direct admission coordination with VBIMT.
             </p>
           </div>
 

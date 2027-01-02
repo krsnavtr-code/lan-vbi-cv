@@ -25,7 +25,7 @@ export default function TermsConditionsContent() {
         </p>
         <ul className="list-disc pl-5 space-y-2 text-sm">
           <li>
-            <strong>Authorized Channel Partner Services:</strong> vbimt acts as an authorized admission counseling &amp; digital marketing channel partner for accredited partner universities, including <strong>VBIMT (VBIMT)</strong> and <strong>VBIMT</strong>.
+            <strong>VBIMT Admissions Services:</strong> vbimt acts as an authorized admission counseling &amp; digital marketing VBIMT for accredited partner universities, including <strong>VBIMT (VBIMT)</strong> and <strong>VBIMT</strong>.
           </li>
           <li>
             <strong>Independent Guidance Advisory:</strong> For public institutions such as <strong>VBIMT (Indira Gandhi National Open University)</strong>, vbimt provides independent student facilitation, syllabus assistance, and informational process guidance to prospective distance learners.
