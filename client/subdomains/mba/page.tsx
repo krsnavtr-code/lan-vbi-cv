@@ -333,39 +333,7 @@ export default function MbaLandingPage() {
                   />
                 </div>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  <select
-                    value={formData.state}
-                    onChange={(e) =>
-                      setFormData({ ...formData, state: e.target.value })
-                    }
-                    className="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#0b1f44]"
-                  >
-                    <option value="">Select State</option>
-                    {INDIAN_STATES.map((st) => (
-                      <option key={st} value={st}>
-                        {st}
-                      </option>
-                    ))}
-                  </select>
 
-                  <select
-                    value={formData.specialisation}
-                    onChange={(e) =>
-                      setFormData({
-                        ...formData,
-                        specialisation: e.target.value,
-                      })
-                    }
-                    className="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#0b1f44]"
-                  >
-                    {SPECIALISATIONS.map((sp) => (
-                      <option key={sp.name} value={sp.name}>
-                        {sp.name}
-                      </option>
-                    ))}
-                  </select>
-                </div>
 
                 <label className="flex items-start gap-2 text-[11px] text-slate-600 cursor-pointer leading-snug">
                   <input
@@ -582,35 +550,7 @@ export default function MbaLandingPage() {
                 }
                 className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#0b1f44]"
               />
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <select
-                  value={formData.state}
-                  onChange={(e) =>
-                    setFormData({ ...formData, state: e.target.value })
-                  }
-                  className="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#0b1f44]"
-                >
-                  <option value="">Select State</option>
-                  {INDIAN_STATES.map((st) => (
-                    <option key={st} value={st}>
-                      {st}
-                    </option>
-                  ))}
-                </select>
-                <select
-                  value={formData.specialisation}
-                  onChange={(e) =>
-                    setFormData({ ...formData, specialisation: e.target.value })
-                  }
-                  className="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-[#0b1f44]"
-                >
-                  {SPECIALISATIONS.map((sp) => (
-                    <option key={sp.name} value={sp.name}>
-                      {sp.name}
-                    </option>
-                  ))}
-                </select>
-              </div>
+
               <label className="flex items-start gap-2 text-[11px] text-slate-600 cursor-pointer leading-snug">
                 <input
                   type="checkbox"
