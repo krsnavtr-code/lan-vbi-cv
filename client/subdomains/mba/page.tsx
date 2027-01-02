@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useRef } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import CompliantFooter from "@/app/components/CompliantFooter";
 
@@ -375,21 +376,21 @@ export default function MbaLandingPage() {
                   <span>
                     I authorize VBIMT to contact me via Call/WhatsApp/Email
                     regarding Online MBA admissions, and I agree to the{" "}
-                    <a
+                    <Link
                       href="/privacy-policy"
-                      target="_blank"
+                      onClick={(e) => e.stopPropagation()}
                       className="text-[#0b1f44] underline font-semibold"
                     >
                       Privacy Policy
-                    </a>{" "}
+                    </Link>{" "}
                     &amp;{" "}
-                    <a
+                    <Link
                       href="/terms-and-conditions"
-                      target="_blank"
+                      onClick={(e) => e.stopPropagation()}
                       className="text-[#0b1f44] underline font-semibold"
                     >
                       Terms
-                    </a>
+                    </Link>
                     .
                   </span>
                 </label>
