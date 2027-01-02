@@ -30,7 +30,7 @@ export default function PolicyLayout({
           <div className="flex items-center gap-2">
             <span className="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
             <span className="font-medium text-slate-200">
-              vbimt – Authorized Admission & Marketing Channel Partner
+              VBIMT — Admissions Open 2027
             </span>
           </div>
           <div className="flex items-center gap-4 text-[11px] text-slate-300">
@@ -137,7 +137,7 @@ export default function PolicyLayout({
                 <span className="text-[#0066ff]">VBIMT</span>
               </div>
               <p className="text-xs text-slate-400 mt-0.5">
-                Authorized Admission & Marketing Partner for Premier Universities
+                VBIMT — Higher Education &amp; Career Programs
               </p>
             </div>
             <div className="flex flex-wrap items-center justify-center gap-4 font-semibold text-slate-300">
@@ -157,7 +157,7 @@ export default function PolicyLayout({
               <strong>Email:</strong> info@vbimt.org.in | <strong>Support:</strong> support@vbimt.org.in
             </p>
             <p className="text-slate-400 pt-2">
-              © {new Date().getFullYear()} vbimt. All rights reserved. vbimt is an authorized admission counseling & marketing channel partner for Online Manipal and Amity University Online, and provides independent guidance for IGNOU programmes.
+              © {new Date().getFullYear()} VBIMT. All rights reserved.
             </p>
           </div>
         </div>

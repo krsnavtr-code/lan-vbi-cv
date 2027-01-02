@@ -91,14 +91,6 @@ export default function CompliantFooter({
               </li>
               <li>
                 <Link
-                  href="/disclaimer"
-                  className={`${isDark ? "text-slate-300 hover:text-white" : "text-slate-700 hover:text-[#0066ff]"} hover:underline transition-colors flex items-center gap-1.5`}
-                >
-                  <span className="text-[#ef3e35]">›</span> Statutory Disclaimer
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="/contact-us"
                   className={`${isDark ? "text-slate-300 hover:text-white" : "text-slate-700 hover:text-[#0066ff]"} hover:underline transition-colors flex items-center gap-1.5`}
                 >
@@ -108,20 +100,6 @@ export default function CompliantFooter({
             </ul>
           </div>
         </div>
-
-        {/* Row 2: Mandatory Statutory Disclaimer Box */}
-        <div className={`border rounded-2xl p-5 sm:p-6 text-[11px] leading-relaxed space-y-2.5 ${isDark
-            ? "bg-white/5 border-white/10 text-slate-300"
-            : "bg-amber-50/70 border-amber-200 text-slate-800 shadow-sm"
-          }`}>
-          <div className={`flex items-center gap-2 ${isDark ? "text-white" : "text-slate-900"} font-bold text-xs uppercase tracking-wider`}>
-            <span className="text-amber-500">⚠️</span>
-            <span>Mandatory Statutory &amp; Partnership Disclaimer:</span>
-          </div>
-
-          <p>
-            <strong>vbimt is an independent counselling platform and is not affiliated with any university.</strong> This landing page provides independent educational counselling and programme information for prospective students. All degrees, syllabi, fee approvals, examinations, and accreditations are governed and conferred solely by the respective universities and statutory authorities. University names, logos, and trademarks belong to their respective owners; no endorsement is implied. vbimt does not guarantee admission or job placement.
-          </p>
 
           <p className={`${isDark ? "text-slate-400" : "text-slate-600"} text-[10px]`}>
             Statutory Notice: All university tuition fees must be deposited directly to the official accounts of the respective awarding university. vbimt offers free counselling; university fees are separate. We never collect unauthorized personal transfers.
